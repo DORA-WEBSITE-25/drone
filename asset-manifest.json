@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DORA-WEBSITE-25/drone/static/css/main.7ed3bdb4.css",
+    "main.js": "/DORA-WEBSITE-25/drone/static/js/main.c7dc0173.js",
+    "index.html": "/DORA-WEBSITE-25/drone/index.html",
+    "main.7ed3bdb4.css.map": "/DORA-WEBSITE-25/drone/static/css/main.7ed3bdb4.css.map",
+    "main.c7dc0173.js.map": "/DORA-WEBSITE-25/drone/static/js/main.c7dc0173.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7ed3bdb4.css",
+    "static/js/main.c7dc0173.js"
+  ]
+}
